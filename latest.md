@@ -1,55 +1,51 @@
-# 2026-12-15 스페이스X 블로그 글감
+# 2026-12-17 스페이스X 블로그 글감
 
-## ① 스타십 16차 공식 발표: 한국 시간 12월 21일(월) 오전 6시, 부스터랑 우주선 둘 다 타워로 잡는다
-
-- 성격: 12/11 '16차 연기' 글의 후속편
+## ① 스타십 슈퍼헤비, 처음으로 플로리다 39A 발사대에 섰다: 1월 말 플로리다 첫 발사 가능성
 
 ### 핵심
 
-- 스페이스X 공식 페이지 기준, 발사 창은 미국 동부 12/20 16:00~17:15 ET, 한국 시간 12/21(월) 06:00~07:15로 75분.
-- 슈퍼헤비 부스터와 스타십 둘 다 발사장으로 돌아와 타워 캐치를 시도.
-- 15차 때는 부스터 부스트백이 연료 부족(low fuel mass)으로 일찍 끝나 자동 중단됐고, 바다 쪽으로 안전하게 우회함.
-- 그래서 이번엔 부스트백·착륙용 예비 연료를 늘림.
-- 우주선은 스타링크 V3 24기를 배치하고, 1기마다 망 용량이 1Tbps씩 늘어남.
-- 앞서 V1 부스터 3기를 캐치했고, 그중 2기는 재비행.
-- 타임라인에 하와이 복귀 점검(Early/Final Hawaii Return Check)이 있고, 재진입은 약 T+22:10.
-- 12/15에 발사 구역, 인도양, 하와이 쪽 첫 비상 재진입 구역 항행경보와 쉽 43 캐치 해역 선박 공지가 나옴(SpaceNotices).
-- FAA 승인은 아직이고, 일정은 바뀔 수 있음.
+- 스타십 1단 슈퍼헤비 부스터가 12월 12일(현지) 플로리다 케네디 우주센터에 도착(NASA 사진 기록 KSC-20261212).
+- 부스터는 기가베이에서 준비한 뒤 39A 발사대에서 시험 예정. 39A는 아폴로(새턴 5)와 우주왕복선이 떠났던 곳으로, 스페이스X가 2014년부터 임차해 팰컨을 쏴 온 발사대(Spaceflight Now).
+- 한 번에 한 단만 옮길 수 있어 2단 스타십 우주선은 1월에 케네디 도착 예정(Spaceflight Now).
+- 스페이스X 발사 담당 부사장 Kiko Dontchev가 39A 스타십 발사대 완공을 밝힘(Spaceflight Now).
+- 케네디 우주센터장 Brian Hughes: 텍사스 다음 발사(16차)가 잘되면 1월 말 플로리다 첫 발사도 가능(12/9 현지 언론, Spaceflight Now 인용).
+- 한국 시간 12월 17일 밤, 부스터 B24가 39A 발사탑 '젓가락 팔' 사이로 옮겨져 첫 기체 들어올리기를 준비 중(LabPadre 현장 보도).
+- 지금까지 스타십은 모두 텍사스 스타베이스에서만 발사됨. 16차는 한국 시간 12/21(월) 06:00~07:15 예정.
 
 ### 출처 링크
 
-- 스페이스X 공식 페이지: https://www.spacex.com/launches/starship-flight-16
-- SpaceNotices 항행경보: https://x.com/SpaceNotices/status/2132765354455880088
-- SpaceNotices 쉽 43 캐치 공지: https://x.com/SpaceNotices/status/2132828705122566159
+- Spaceflight Now: https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/
+- NASA 이미지: https://images.nasa.gov/details/KSC-20261212-PH-KLS01_0133
+- LabPadre 현장 글: https://x.com/LabPadre/status/2133539573514854774
 
 ### 이미지
 
-- https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped_horizontal).jpg
-  - CC BY-SA 2.0, 촬영 Mobilus In Mobili, 작가 표기 필요
-- https://commons.wikimedia.org/wiki/File:NASA_Marshall_visit_to_Super_Heavy_booster.jpg
-  - 퍼블릭 도메인, NASA
+- https://images.nasa.gov/details/KSC-20261212-PH-KLS01_0133
+  - NASA 사진(Kim Shiflett), NASA 미디어 이용 지침 따름(출처 NASA 표기)
 
 ### 추천 제목
 
-스타십 16차 발사 일정 한국 시간 12월 21일 오전 6시, 부스터·우주선 동시 캐치 도전
+스타십 슈퍼헤비 플로리다 39A 도착, 아폴로 발사대에서 첫 발사는 언제?
 
-## ② 스타링크 인도 출시 어디까지 왔나: 2년짜리 시험 주파수 신청
+## ② 유나이티드항공 새 소형 제트기 CRJ450, 스타링크 와이파이 단다 (12월 18일 첫 운항)
 
 ### 핵심
 
-- 스타링크가 인도 통신부(DoT)에 2년 동안 쓸 시험용 주파수를 요청(정부 소식통 인용 12/15 보도).
-- 시험 기간에는 상업 서비스 불가, 계획한 접속 용량의 최대 5% 정도까지만 사용 가능.
-- 상업용 주파수 배분은 아직 내각 승인 대기.
+- 유나이티드항공이 41석 CRJ450을 미국 시간 12월 18일 시카고 오헤어→사우스벤드 노선에 첫 투입(유나이티드 보도자료 2026-12-16).
+- 기내 와이파이는 스타링크, MileagePlus 회원은 무료.
+- 1등석(United First)에는 머리 위 선반 대신 짐 보관 옷장, 이코노미는 큰 선반, 2027년 초까지 전 좌석 전원.
+- 발표 9개월 만에 첫 운항.
+- 국내 연결고리: 대한항공·아시아나도 스타링크 기내 와이파이 확대 중(숫자는 원문 재확인).
 
 ### 출처 링크
 
-- ET Now: https://www.etnownews.com/news/starlink-seeks-two-year-trial-spectrum-for-satellite-broadband-services-in-india-sources-article-156677263
-- NDTV Profit: https://www.ndtvprofit.com/business/starlink-in-india-soon-musk-s-firm-asks-government-for-2-year-trial-spectrum-sources-12466979
+- 유나이티드 보도자료: https://www.united.com/en/us/newsroom/announcements/cision-125504
+- 유나이티드 스타링크 안내: https://www.united.com/en/us/fly/travel/inflight/starlink-wifi.html
 
 ### 이미지
 
-- 확인된 이미지 없음
+- 확인된 무료 라이선스 이미지 없음(유나이티드 보도자료 사진은 사용 조건 확인 필요)
 
 ### 추천 제목
 
-스타링크 인도 출시 언제? 2년 시험 주파수 신청 정리
+유나이티드항공 CRJ450 스타링크 무료 와이파이, 41석 소형 제트기 12월 18일 첫 운항
